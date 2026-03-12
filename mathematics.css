@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.nav-bar {
+    background-color: #bcaaaa;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    position: fixed;
+  
+
+}
+.nav-bar #back{
+    color: rgb(26, 67, 143);
+    font-size: 25px;
+    text-decoration: none;
+   
+    border:none;
+    margin-top: -40px;
+    margin-left: -200px;
+    text-decoration: underline;
+}
+#back:hover{
+    color: rgb(0, 0, 0);
+    background-color: #bcaaaa;
+}
+.nav-bar i{
+    color: rgb(74, 108, 33);
+    font-size:40px;
+    font-weight: bold;
+    padding: 14px 20px;
+    text-decoration: none;
+  margin-left:-150px;
+}
+.nav-bar h1 {
+    color: rgb(106, 10, 202);
+    font-size: 35px;
+    font-weight: bold;
+    margin-left:-170px;
+    text-wrap: nowrap;
+    padding: 14px 20px;
+}
+.nav-list{
+    list-style-type: none;
+    display:flex;
+    justify-content: space-evenly;
+ 
+   
+
+}
+.nav-list li {
+    display: flex;
+  
+}
+.nav-bar a {
+    color: rgb(0, 0, 0);
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+}
+.nav-bar a:hover {
+    background-color: rgb(102, 102, 205);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
